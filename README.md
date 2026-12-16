@@ -1,46 +1,39 @@
-# Awesome-Database-Admin-Console
+![Awesome Database Admin Console Banner](assets/banner.svg)
 
-## Top Database Admin Console Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Database-Admin-Console/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Database-Admin-Console?style=social" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🗄️ Awesome Database Admin Console
 
+**Curated List of Top SaaS Database Admin Consoles & Open-Source Database GUIs, SQL Workbenches, Schema Editors, and Self-Hosted BaaS Studios**
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
+*Last updated: December 2026*
 
-*Focused on Web-Based Database GUIs, Visual Schema & Table Editors, SQL Workbenches, Cluster Monitoring Consoles & Self-Hosted BaaS Studios*  
+This repository tracks the leading **SaaS database management platforms** and **open-source database admin consoles** for PostgreSQL, MySQL, MongoDB, Redis, SQLite, and distributed SQL. These tools empower developers, DBAs, and DevOps teams with intuitive web or desktop interfaces to browse schemas, edit rows/documents visually, profile SQL/NoSQL queries, manage indexes and branches, and monitor cluster health.
 
-**Last updated: December 2026**
+---
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🚀 Open-Source GitHub Projects](#-open-source-github-projects)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Database Admin Consoles**. These tools give developers, DBAs, and operations teams an intuitive web or desktop interface to browse schemas, inspect and edit rows/documents visually, run and profile SQL/NoSQL queries, manage indexes and branches, and monitor replication health and query performance across relational, document, and key-value databases.
+---
 
+## 📊 Sector Overview & Market Dynamics
 
+The global **Database-as-a-Service (DBaaS) and Database Management Tools** market is estimated at **$25B–$35B+ in 2026** (within the broader $100B+ DBMS market), growing rapidly at 15–20% CAGR driven by cloud-native architectures and AI-assisted development. The sector is **moderately fragmented** rather than winner-take-all: hyperscalers (AWS, Google Cloud) capture massive infrastructure spend, while specialized platforms (MongoDB Atlas, Supabase, Neon, CockroachDB) and open-source GUIs (DBeaver, pgAdmin, NocoDB) thrive by owning developer experience, serverless branching, and multi-engine workflows.
 
-**Examples** include MongoDB Atlas Admin Console, Supabase Studio, PlanetScale Console, Neon Console, CockroachDB Cloud Console, AWS RDS Console, Firebase Console, Retool, Hasura Console, and Upstash Console (the category leaders). 
+---
 
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for web-based BaaS & Postgres admin studios (`Supabase Studio`, `Hasura Console`, `Directus`, `PocketBase`, `Appwrite`), universal multi-database web & desktop GUIs (`CloudBeaver`, `DBeaver`, `pgAdmin 4`, `Adminer`, `Beekeeper Studio`, `DbGate`, `WhoDB`), and specialized NoSQL & cache admin consoles (`Mongo Express`, `Redis Insight`, `phpMyAdmin`, `CockroachDB DB Console`) — ideal for backend developers, DBAs, and DevOps teams building sovereign database management interfaces.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,130 +48,87 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[PlanetScale Console](https://planetscale.com)** | MySQL/Vitess database platform console built around developer workflows—offering non-blocking schema deploy requests, branching diffs, query insights, and shard monitoring. | Base Plan starts at $5/mo (Postgres single node PS-5: 1/16 vCPU, 512 MB RAM); $15/mo HA; $39/mo Vitess MySQL | No permanent free tier or standard free trial; entry testing starts at $5/mo single-node tier | ~$105M–$185M total funding (~$1B est. valuation) |
 | **[Upstash Console](https://upstash.com)** | Serverless Redis/Valkey, Vector, and Kafka management console offering an interactive Data Browser, CLI web terminal, latency analytics, and multi-region replication controls. | Fixed Plan starts at $10/mo (250 MB); PAYG at $0.20/100K commands + $0.25/GB-mo storage | Free Forever: 1 database, 250 MB data size, 500K commands/mo, 10 GB bandwidth/mo, 10K max commands/sec | $11.9M total funding (>$1M ARR) |
 
+---
 
+## 🚀 Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub stars (descending):*
 
-
-
-- **[Supabase Studio (Self-Hosted)](https://github.com)**  
-
+- **[Supabase Studio (Self-Hosted)](https://github.com/supabase/supabase)** [![Stars](https://img.shields.io/github/stars/supabase/supabase?style=social&color=white)](https://github.com/supabase/supabase/stargazers)  
   Open-source React/Next.js web administration interface for PostgreSQL providing a spreadsheet-like table editor, SQL runner, schema visualizer, and RLS policy manager.
 
+- **[NocoDB](https://github.com/nocodb/nocodb)** [![Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+  Open-source Airtable-style database frontend turning PostgreSQL, MySQL, SQL Server, and SQLite into collaborative spreadsheet-like admin consoles.
 
-
-- **[CloudBeaver (DBeaver Team)](https://github.com)**  
-
-  Cloud-native, web-based universal database manager built by the DBeaver team supporting PostgreSQL, MySQL, SQL Server, Oracle, ClickHouse, Snowflake, and MongoDB in any browser.
-
-
-
-- **[pgAdmin 4](https://github.com)**  
-
-  The most popular full-featured open-source web administration and development platform for PostgreSQL featuring visual EXPLAIN query plans, schema diffing, and server dashboards.
-
-
-
-- **[DbGate](https://github.com)**  
-
-  Modern, cross-platform open-source database manager running both as a Docker web app and desktop client with unified support for SQL (Postgres, MySQL, MSSQL, SQLite) and NoSQL (MongoDB, Redis).
-
-
-
-- **[WhoDB](https://github.com)**  
-
-  Lightweight, ultra-fast open-source database management UI written in Go and React featuring interactive schema graphs, natural-language chat querying, and broad SQL/NoSQL support.
-
-
-
-- **[Adminer](https://github.com)**  
-
-  Battle-tested, single-file PHP web database management tool supporting PostgreSQL, MySQL, MariaDB, SQLite, MS SQL, Oracle, and Elasticsearch with minimal resource footprint.
-
-
-
-- **[Beekeeper Studio](https://github.com)**  
-
-  Modern, sleek open-source SQL editor and database manager offering tabbed query execution, visual table editing, and saved queries across Postgres, MySQL, SQLite, and DuckDB.
-
-
-
-- **[DBeaver (Community Edition)](https://github.com)**  
-
-  Universal open-source desktop database workbench supporting 100+ database engines with ER diagrams, data transfer wizards, mock data generators, and SQL autocomplete.
-
-
-
-- **[Directus](https://github.com)**  
-
-  Real-time data studio and headless CMS wrapping any SQL database with an intuitive no-code admin console, granular RBAC permissions, and instant REST/GraphQL APIs.
-
-
-
-- **[PocketBase](https://github.com)**  
-
+- **[PocketBase](https://github.com/pocketbase/pocketbase)** [![Stars](https://img.shields.io/github/stars/pocketbase/pocketbase?style=social&color=white)](https://github.com/pocketbase/pocketbase/stargazers)  
   Single-binary open-source Go backend featuring an embedded SQLite database, real-time subscriptions, user auth, and a clean built-in web Admin UI.
 
-
-
-- **[Appwrite](https://github.com)**  
-
+- **[Appwrite](https://github.com/appwrite/appwrite)** [![Stars](https://img.shields.io/github/stars/appwrite/appwrite?style=social&color=white)](https://github.com/appwrite/appwrite/stargazers)  
   Comprehensive self-hosted Backend-as-a-Service platform featuring a rich web console for managing collections, attributes, indexes, permissions, functions, and storage buckets.
 
+- **[DBeaver (Community Edition)](https://github.com/dbeaver/dbeaver)** [![Stars](https://img.shields.io/github/stars/dbeaver/dbeaver?style=social&color=white)](https://github.com/dbeaver/dbeaver/stargazers)  
+  Universal open-source desktop database workbench supporting 100+ database engines with ER diagrams, data transfer wizards, mock data generators, and SQL autocomplete.
 
+- **[Directus](https://github.com/directus/directus)** [![Stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+  Real-time data studio and headless CMS wrapping any SQL database with an intuitive no-code admin console, granular RBAC permissions, and instant REST/GraphQL APIs.
 
-- **[Hasura GraphQL Engine Console](https://github.com)**  
-
-  Built-in web admin console accompanying Hasura OSS for visually tracking tables, foreign-key relationships, row/column permissions, and database migrations.
-
-
-
-- **[Mongo Express](https://github.com)**  
-
-  Lightweight, web-based MongoDB administrative interface built with Node.js and Express for browsing databases, collections, BSON documents, and GridFS files.
-
-
-
-- **[phpMyAdmin](https://github.com)**  
-
-  Classic, widely deployed open-source web administration tool for MySQL and MariaDB offering full SQL execution, user privilege management, and CSV/SQL import-export.
-
-
-
-- **[RedisInsight (Open Source)](https://github.com)**  
-
-  Visual database management and debugging GUI for Redis and Valkey featuring key-space tree browsers, memory analyzers, slow-log profilers, and interactive CLI workbenches.
-
-
-
-- **[CockroachDB DB Console](https://github.com)**  
-
+- **[CockroachDB DB Console](https://github.com/cockroachdb/cockroach)** [![Stars](https://img.shields.io/github/stars/cockroachdb/cockroach?style=social&color=white)](https://github.com/cockroachdb/cockroach/stargazers)  
   Built-in web administration UI bundled inside open-source CockroachDB for inspecting cluster node health, SQL statement statistics, active transactions, and storage metrics.
 
+- **[Hasura GraphQL Engine Console](https://github.com/hasura/graphql-engine)** [![Stars](https://img.shields.io/github/stars/hasura/graphql-engine?style=social&color=white)](https://github.com/hasura/graphql-engine/stargazers)  
+  Built-in web admin console accompanying Hasura OSS for visually tracking tables, foreign-key relationships, row/column permissions, and database migrations.
 
+- **[Chat2DB](https://github.com/CodePhiliaX/Chat2DB)** [![Stars](https://img.shields.io/github/stars/CodePhiliaX/Chat2DB?style=social&color=white)](https://github.com/CodePhiliaX/Chat2DB/stargazers)  
+  AI-powered open-source SQL client and database management console supporting natural-language-to-SQL, multi-database connections, and visual schema exploration.
 
-- **[NocoDB](https://github.com)** & **[Baserow](https://github.com)**  
+- **[DB Browser for SQLite](https://github.com/sqlitebrowser/sqlitebrowser)** [![Stars](https://img.shields.io/github/stars/sqlitebrowser/sqlitebrowser?style=social&color=white)](https://github.com/sqlitebrowser/sqlitebrowser/stargazers)  
+  High-quality, visual open-source tool to create, design, and edit SQLite-compatible database files with a spreadsheet-like interface.
 
-  Open-source Airtable-style database frontends turning PostgreSQL and MySQL into collaborative spreadsheet-like admin consoles for operations and non-technical teams.
+- **[Beekeeper Studio](https://github.com/beekeeper-studio/beekeeper-studio)** [![Stars](https://img.shields.io/github/stars/beekeeper-studio/beekeeper-studio?style=social&color=white)](https://github.com/beekeeper-studio/beekeeper-studio/stargazers)  
+  Modern, sleek open-source SQL editor and database manager offering tabbed query execution, visual table editing, and saved queries across Postgres, MySQL, SQLite, and DuckDB.
 
+- **[Bytebase](https://github.com/bytebase/bytebase)** [![Stars](https://img.shields.io/github/stars/bytebase/bytebase?style=social&color=white)](https://github.com/bytebase/bytebase/stargazers)  
+  Open-source database DevSecOps and CI/CD platform with a collaborative web SQL editor, schema change review workflows, and data access control.
 
+- **[RedisInsight (Open Source)](https://github.com/redis/RedisInsight)** [![Stars](https://img.shields.io/github/stars/redis/RedisInsight?style=social&color=white)](https://github.com/redis/RedisInsight/stargazers)  
+  Visual database management and debugging GUI for Redis and Valkey featuring key-space tree browsers, memory analyzers, slow-log profilers, and interactive CLI workbenches.
 
-- **[Datasette](https://github.com)**  
+- **[phpMyAdmin](https://github.com/phpmyadmin/phpmyadmin)** [![Stars](https://img.shields.io/github/stars/phpmyadmin/phpmyadmin?style=social&color=white)](https://github.com/phpmyadmin/phpmyadmin/stargazers)  
+  Classic, widely deployed open-source web administration tool for MySQL and MariaDB offering full SQL execution, user privilege management, and CSV/SQL import-export.
 
-  Open-source Python web application for exploring, faceting, filtering, and querying SQLite and Parquet databases through a clean, shareable web interface.
+- **[Adminer](https://github.com/vrana/adminer)** [![Stars](https://img.shields.io/github/stars/vrana/adminer?style=social&color=white)](https://github.com/vrana/adminer/stargazers)  
+  Battle-tested, single-file PHP web database management tool supporting PostgreSQL, MySQL, MariaDB, SQLite, MS SQL, Oracle, and Elasticsearch with minimal resource footprint.
 
+- **[DbGate](https://github.com/dbgate/dbgate)** [![Stars](https://img.shields.io/github/stars/dbgate/dbgate?style=social&color=white)](https://github.com/dbgate/dbgate/stargazers)  
+  Modern, cross-platform open-source database manager running both as a Docker web app and desktop client with unified support for SQL (Postgres, MySQL, MSSQL, SQLite) and NoSQL (MongoDB, Redis).
 
+- **[Mongo Express](https://github.com/mongo-express/mongo-express)** [![Stars](https://img.shields.io/github/stars/mongo-express/mongo-express?style=social&color=white)](https://github.com/mongo-express/mongo-express/stargazers)  
+  Lightweight, web-based MongoDB administrative interface built with Node.js and Express for browsing databases, collections, BSON documents, and GridFS files.
 
-### Additional Strong Open-Source Options
+- **[CloudBeaver (DBeaver Team)](https://github.com/dbeaver/cloudbeaver)** [![Stars](https://img.shields.io/github/stars/dbeaver/cloudbeaver?style=social&color=white)](https://github.com/dbeaver/cloudbeaver/stargazers)  
+  Cloud-native, web-based universal database manager built by the DBeaver team supporting PostgreSQL, MySQL, SQL Server, Oracle, ClickHouse, Snowflake, and MongoDB in any browser.
 
+- **[WhoDB](https://github.com/clidey/whodb)** [![Stars](https://img.shields.io/github/stars/clidey/whodb?style=social&color=white)](https://github.com/clidey/whodb/stargazers)  
+  Lightweight, ultra-fast open-source database management UI written in Go and React featuring interactive schema graphs, natural-language chat querying, and broad SQL/NoSQL support.
 
+- **[pgAdmin 4](https://github.com/pgadmin-org/pgadmin4)** [![Stars](https://img.shields.io/github/stars/pgadmin-org/pgadmin4?style=social&color=white)](https://github.com/pgadmin-org/pgadmin4/stargazers)  
+  The most popular full-featured open-source web administration and development platform for PostgreSQL featuring visual EXPLAIN query plans, schema diffing, and server dashboards.
 
-- **[Pomerium](https://github.com)** and **[OAuth2 Proxy](https://github.com)** for placing enterprise SSO (OIDC/SAML) and MFA authentication in front of self-hosted web consoles (`pgAdmin`, `CloudBeaver`, `Adminer`).
+---
 
-- **[Teleport](https://github.com)** for zero-trust web-based SQL terminal and database session recording without exposing database ports publicly.
+## ⭐ Star History
 
-- **[Harlequin](https://github.com)** and **[pgcli](https://github.com)** for fast, SSH-friendly terminal SQL IDEs when web consoles are restricted in air-gapped environments.
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Database-Admin-Console&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Database-Admin-Console&type=date&legend=top-left)
 
-- **[Appsmith](https://github.com)** and **[Budibase](https://github.com)** for building custom, domain-specific internal database admin panels with approval workflows.
+---
 
-- Many community **Docker Compose + Nginx / Traefik** bundles pairing databases with `CloudBeaver`, `WhoDB`, or `pgAdmin` behind HTTPS reverse proxies.
+## 💖 Support
+
+Thank you for exploring **Awesome Database Admin Console**! 🙏
+
+If you found this curated list helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute new tools
+- 📢 **Share** it with your developer, DBA, and DevOps community
+
+☕ **Buy me a coffee:** [Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)
